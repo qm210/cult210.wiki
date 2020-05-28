@@ -35,3 +35,14 @@ designvorschlag: server hat git repo für den track
 Matzemilian, [25.05.20 11:49]
 also im einfachsten fall wär es auch einfach mal möglich, zu jedem track einen ordner mit einer historie an midifiles anzulegen
 
+Alex NR4, [28.05.20 11:28]
+- vorschlag: klick fügt hinzu, rechtsklick zieht ab, 123456 stellt die breite ein
+
+Alex NR4, [28.05.20 11:28]
+genauso wie ctrl+wheel
+
+Alex NR4, [28.05.20 11:26]
+denkst du es ist gut wenn wir links den grundton angeben im editor und dann relativ dazu das widget befüllen? so dass man automatisch da ist wo der shit passiert
+
+Alex NR4, [28.05.20 11:26]
+in der regel sind das max. 2 oktaven, und wenn man mehr braucht kann man ja immer noch scrollen
